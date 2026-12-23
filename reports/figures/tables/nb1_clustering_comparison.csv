@@ -1,0 +1,3 @@
+Algorithm,Silhouette Score (higher is better),Davies-Bouldin Index (lower is better)
+K-Means,0.24490390810484242,1.3723202528282978
+Agglomerative (Ward),0.2233482142659578,1.4195853457519718
